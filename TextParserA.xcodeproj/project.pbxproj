@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		BFFE7C9E2F04E00B00011CA9 /* ArgumentParser in Frameworks */ = {isa = PBXBuildFile; productRef = BFFE7C9D2F04E00B00011CA9 /* ArgumentParser */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXCopyFilesBuildPhase section */
 		BFFE7C8A2F04C86100011CA9 /* CopyFiles */ = {
 			isa = PBXCopyFilesBuildPhase;
@@ -35,6 +39,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				BFFE7C9E2F04E00B00011CA9 /* ArgumentParser in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -77,6 +82,7 @@
 			);
 			name = TextParserA;
 			packageProductDependencies = (
+				BFFE7C9D2F04E00B00011CA9 /* ArgumentParser */,
 			);
 			productName = TextParserA;
 			productReference = BFFE7C8C2F04C86100011CA9 /* TextParserA */;
@@ -106,6 +112,9 @@
 			);
 			mainGroup = BFFE7C832F04C86100011CA9;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				BFFE7C9C2F04E00B00011CA9 /* XCRemoteSwiftPackageReference "swift-argument-parser" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = BFFE7C8D2F04C86100011CA9 /* Products */;
 			projectDirPath = "";
@@ -295,6 +304,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		BFFE7C9C2F04E00B00011CA9 /* XCRemoteSwiftPackageReference "swift-argument-parser" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/apple/swift-argument-parser.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.7.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		BFFE7C9D2F04E00B00011CA9 /* ArgumentParser */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BFFE7C9C2F04E00B00011CA9 /* XCRemoteSwiftPackageReference "swift-argument-parser" */;
+			productName = ArgumentParser;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = BFFE7C842F04C86100011CA9 /* Project object */;
 }
